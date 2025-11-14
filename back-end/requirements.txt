@@ -1,0 +1,23 @@
+# Minimal Python dependencies for the SourceCodeDetection backend
+# Install with: pip install -r SourceCodeDetection/requirements.txt
+
+Flask
+flask-bcrypt
+Flask-JWT-Extended
+Flask-Cors
+pdfkit
+scikit-learn
+numpy
+nltk
+pandas
+werkzeug
+joblib
+
+# Notes:
+# - For deterministic TF-IDF behavior across environments you can pin scikit-learn
+#   to the version used by your baseline (example: scikit-learn==1.3.2).
+# - On Windows, pdfkit requires an external wkhtmltopdf binary (install separately)
+#   or remove pdfkit if you don't need PDF output.
+# - After installing, you may need to run:
+#     python -m nltk.downloader punkt
+#   (the backend already tries to auto-download `punkt` if missing).

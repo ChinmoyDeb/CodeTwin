@@ -1,0 +1,10 @@
+Flask>=2.0
+flask-bcrypt
+Flask-JWT-Extended
+Flask-Cors
+pandas
+pdfkit
+werkzeug
+nltk
+numpy
+scikit-learn
